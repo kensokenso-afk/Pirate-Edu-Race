@@ -16,7 +16,7 @@ Catatan untuk Claude: baca file ini dulu, lalu buka hanya file yang relevan deng
 | `js/multiplayer.js` | Multiplayer MQTT, tanda tangan pesan, chat, keluarkan pemain, integrasi akun |
 | `js/account.js` | Akun, token, tiket pertandingan (dengan percobaan ulang), antrean skor. Dimuat dinamis oleh `multiplayer.js` |
 | `js/reset-data.js` | Tombol "RESET SEMUA DATA": menggantikan `confirmResetData`, akun tetap masuk |
-| `js/pixel-scene.js` | Latar laut pixel (`#scene-canvas`) |
+| `js/latar.js` | Latar video kapal (`#latar-video`, aset di `img/latar/`); `js/pixel-scene.js` tidak dimuat lagi |
 | `js/pixel-race.js` | Arena balapan tampak atas (`#race-canvas`), memasang kelas `px-race` bila berhasil |
 | `js/pixel-avatar.js` | Avatar, ikon item, panel "Tampilanmu", teks efek item (`FX_DESC`) |
 | `js/pixel-fx.js` | Efek semua item Storwin |

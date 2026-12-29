@@ -1,16 +1,16 @@
 /* css/pixel.css — gaya upgrade grafis pixel (milik Claude). Dimuat setelah style.css dan multiplayer.css. */
-        /* LATAR LAUT PIXEL ART (semua layar) — digambar di <canvas id="scene-canvas"> yang berada di belakang
-           semua layar. Layar dibuat transparan; kaidah tanpa @layer ini mengalahkan .screen dan .ocean-pattern.
-           Gradient pada #game-container hanya cadangan bila canvas/JS gagal. */
-        #game-container { background: linear-gradient(180deg, #69dbe8 0%, #33acd5 55%, #1b73ae 100%); }
+        /* LATAR VIDEO KAPAL (semua layar) — di belakang semua layar, yang dibuat transparan.
+           Video 512x1024 (1:2) selalu memenuhi #game-container; bagian atas tidak pernah terpotong.
+           Warna pada #game-container hanya cadangan bila video gagal dimuat. */
+        #game-container { background: linear-gradient(180deg, #4fb8f8 0%, #1fb8e8 45%, #1565b8 100%); }
         #game-container > .screen { background: none; animation: none; }
         #scene-wrap { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-        #scene-canvas { position: absolute; left: 0; top: 0; image-rendering: pixelated; }
+        #latar-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; image-rendering: pixelated; }
         /* teks langsung di atas laut diberi bayangan tipis agar tetap terbaca */
         #game-container > .screen .text-white, #game-container > .screen .text-yellow-300,
         #game-container > .screen .text-yellow-200 { text-shadow: 1px 1px 0 #0b3d66, 0 0 4px rgba(11,61,102,.7); }
-        #screen-main-menu h1 { text-shadow: 2px 2px 0 #2c1a0e, 0 0 6px rgba(44,26,14,.45); }
-        #screen-main-menu h1 + p { text-shadow: 1px 1px 0 #2c1a0e, 0 0 4px rgba(44,26,14,.6); }
+        #screen-main-menu h1 { text-shadow: -2px -2px 0 #2c1a0e, 2px -2px 0 #2c1a0e, -2px 2px 0 #2c1a0e, 3px 3px 0 #2c1a0e; }
+        #screen-main-menu h1 + p { text-shadow: -1px -1px 0 #2c1a0e, 1px -1px 0 #2c1a0e, -1px 1px 0 #2c1a0e, 2px 2px 0 #2c1a0e, 0 0 6px #2c1a0e; }
         /* ARENA BALAPAN pixel art (tampak atas). Kapal emoji lama disembunyikan tetapi tetap ada di DOM
            (posisi & animasinya dibaca oleh skrip arena), sehingga logika game tidak berubah. */
         /* Penyembunyian kapal emoji & latar lama hanya berlaku bila kelas html.px-race ada. Kelas itu dipasang

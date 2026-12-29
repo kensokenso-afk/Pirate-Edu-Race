@@ -22,7 +22,7 @@
 <body>
 
 <div id="game-container">
-    <div id="scene-wrap" aria-hidden="true"><canvas id="scene-canvas"></canvas></div>
+    <div id="scene-wrap" aria-hidden="true"><video id="latar-video" src="img/latar/kapal.mp4" poster="img/latar/diam.webp" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video></div>
 
     <!-- 1. LOADING SCREEN -->
     <div id="screen-loading" class="screen active justify-center items-center text-center ocean-pattern">
@@ -503,7 +503,7 @@
 
 <script src="js/game.js"></script>
 <script src="js/multiplayer.js" id="mp-script"></script>
-<script src="js/pixel-scene.js"></script>
+<script src="js/latar.js"></script>
 <script src="js/pixel-race.js"></script>
 <script src="js/pixel-avatar.js"></script>
 <script src="js/pixel-fx.js"></script>
