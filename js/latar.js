@@ -16,6 +16,8 @@
     const mo = new MutationObserver(sync);
     root.querySelectorAll('.screen').forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
     document.addEventListener('visibilitychange', sync);
-    document.addEventListener('pointerdown', sync, { once: true });   // cadangan bila autoplay diblokir
+    // cadangan bila autoplay diblokir: coba lagi tiap sentuhan dilepas (di layar sentuh, 'pointerdown' belum dihitung izin memutar)
+    document.addEventListener('pointerup', sync);
+    window.addEventListener('pageshow', sync);   // iOS memulihkan halaman dari bfcache tanpa 'visibilitychange'
     sync();
 })();
